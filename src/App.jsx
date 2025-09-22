@@ -1,9 +1,15 @@
-import React from 'react'
+import React from "react";
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { RouteIndex } from "./helpers/RouteName";
 
 const App = () => {
   return (
-    <div>App</div>
-  )
-}
+    <BrowserRouter>
+      <Routes>
+        <Route path={RouteIndex} element={<Layout />} />
+      </Routes>
+    </BrowserRouter>
+  );
+};
 
-export default App
+export default App;
